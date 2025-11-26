@@ -1,0 +1,5 @@
+{
+  "name": "Game 4",
+  "description": "A mobile-first, multiplayer number guessing game with an Indian mythology theme. Users guess a unique 4-digit number. Features real-time turns, spectating, and room management.",
+  "requestFramePermissions": []
+}
